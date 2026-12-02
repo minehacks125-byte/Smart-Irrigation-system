@@ -962,7 +962,8 @@ function renderGantt(){
   $$('#gantt .gr').forEach(function(b){b.addEventListener('click',function(){selTask=+b.dataset.t;renderGantt()})});
   var p=PLAN[selTask];
   var dates=p[2]===p[3]?p[2]+' Nov':p[2]+' to '+p[3]+' Nov';
-  $('#gDetail').innerHTML='<b style="font-family:var(--fd);font-size:1.15rem">'+p[1]+'</b><div class="meta"><span>'+dates+' 2027</span><span>Planned '+p[4]+'</span><span>'+p[5]+'</span></div><p>'+p[6]+'</p>';
+  $('#gDetail').innerHTML='<b style="font-family:var(--fd);font-size:1.15rem">'+p[1]+'</b><div class="meta"><span>'+dates+' 2026
+    </span><span>Planned '+p[4]+'</span><span>'+p[5]+'</span></div><p>'+p[6]+'</p>';
 }
 renderGantt();
 
